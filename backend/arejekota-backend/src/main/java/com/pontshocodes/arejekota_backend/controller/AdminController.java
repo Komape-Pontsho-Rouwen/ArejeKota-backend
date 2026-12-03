@@ -1,16 +1,15 @@
 package com.pontshocodes.arejekota_backend.controller;
 
 import com.pontshocodes.arejekota_backend.dto.LoginRequest;
-import com.pontshocodes.arejekota_backend.dto.PendingVendorResponse;
+
 import com.pontshocodes.arejekota_backend.dto.VendorApprovalResponse;
-import com.pontshocodes.arejekota_backend.entity.Vendor;
+
 import com.pontshocodes.arejekota_backend.service.AdminService;
 import com.pontshocodes.arejekota_backend.service.VendorService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
-import java.util.ArrayList;
-import java.util.List;
+
 
 
 @RestController

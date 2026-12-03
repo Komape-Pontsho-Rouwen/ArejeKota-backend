@@ -2,7 +2,7 @@ package com.pontshocodes.arejekota_backend.controller;
 
 
 import com.pontshocodes.arejekota_backend.dto.*;
-import com.pontshocodes.arejekota_backend.entity.Customer;
+
 import com.pontshocodes.arejekota_backend.service.CustomerService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -12,6 +12,7 @@ import org.springframework.web.bind.annotation.*;
 public class CustomerController {
 
     private final CustomerService customerService;
+    
     public CustomerController(CustomerService customerService) {
         this.customerService = customerService;
     }

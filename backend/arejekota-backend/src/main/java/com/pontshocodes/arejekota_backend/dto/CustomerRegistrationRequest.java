@@ -22,16 +22,16 @@ public class CustomerRegistrationRequest {
         this.password = password;
     }
     public String getFirstName(){
-        return this.firstName ;
+        return firstName ;
     }
     public String getLastName(){
-        return this.lastName = lastName;
+        return lastName;
     }
     public String getEmail(){
-        return this.email;
+        return email;
     }
     public String getPassword(){
-        return this.password ;
+        return password ;
     }
 
 }

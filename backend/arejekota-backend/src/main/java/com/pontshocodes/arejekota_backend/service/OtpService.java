@@ -1,14 +1,13 @@
 package com.pontshocodes.arejekota_backend.service;
 
-import com.pontshocodes.arejekota_backend.entity.Customer;
 import com.pontshocodes.arejekota_backend.entity.OtpCode;
 import com.pontshocodes.arejekota_backend.repository.OtpCodeRepository;
 import jakarta.transaction.Transactional;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDateTime;
-import java.util.Optional;
 import java.util.Random;
+
 @Service
 public class OtpService {
 

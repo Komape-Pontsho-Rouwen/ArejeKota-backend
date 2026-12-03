@@ -16,7 +16,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
-import java.util.Random;
+
 
 @Service
 public class VendorService {
@@ -195,7 +195,7 @@ public class VendorService {
             throw new IllegalArgumentException("Current Password is incorrect");
         }
         String passwordPattern = "^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*[\\W_]).{8,}$";
-        if(!passwordPattern.matches(passwordPattern)){
+        if(!newPassword.matches(passwordPattern)){
             throw new IllegalArgumentException("Please enter a strong password");
         }
 
@@ -275,9 +275,7 @@ public class VendorService {
 
     }
 
-
 }
-
 
 
 

@@ -19,6 +19,7 @@ public class CustomerService {
 
 
     //Constructor Injection
+
     public CustomerService(CustomerRepository customerRepository, PasswordEncoder passwordEncoder, OtpService otpService, JwtService jwtService) {
         this.customerRepository = customerRepository;
         this.passwordEncoder = passwordEncoder;
@@ -29,6 +30,7 @@ public class CustomerService {
 
     public Customer registerCustomer(String firstName, String lastName, String email, String password) {
         // Validating values before using our method
+
         if (firstName == null || firstName.isBlank()) {
             throw new IllegalArgumentException("First Name is required");
         }
@@ -60,11 +62,13 @@ public class CustomerService {
         Customer savedCustomer = customerRepository.save(customer);
 
         otpService.generateOTP(savedCustomer.getEmail());
+        
 
         return savedCustomer;
     }
 
     @Transactional
+    
     public void activateAccount(String email, String submittedCode) {
         Optional<Customer> result = customerRepository.findByEmail(email);
         Customer customer;//declaring a variable that can refer to a customer object

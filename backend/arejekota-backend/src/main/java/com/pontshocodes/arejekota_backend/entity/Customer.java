@@ -40,21 +40,21 @@ public class Customer {
         return this.id;
     }
     public String getFirstName(){
-        return this.firstName;
+        return firstName;
     }
     public String getLastName(){
-        return this.lastName;
+        return lastName;
     }
     public String getEmail(){
-        return this.email;
+        return email;
     }
     public String getPasswordHash(){
-        return this.passwordHash;
+        return passwordHash;
     }
     public LocalDateTime getCreatedAt(){
-        return this.createdAt;
+        return createdAt;
     }
-    public boolean isActive(){return this.active;}
+    public boolean isActive(){return active;}
 
     //Setters for our fields
     public void setId(Long Id){
