@@ -25,7 +25,7 @@ public class Restaurant{
         @Column(name = "phone_number", nullable = false, length = 20)
         private String phoneNumber;
 
-        // Only the link is stored. The image file itself lives in the uploads folder.
+        // Holds the name of the present restaurant cover.
         @Column(name = "image_url", nullable = false)
         private String imageUrl;
 
