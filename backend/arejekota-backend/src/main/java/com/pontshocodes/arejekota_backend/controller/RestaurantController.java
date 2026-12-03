@@ -39,11 +39,24 @@ public class RestaurantController {
                 restaurant.getName(),
                 restaurant.getDescription(),
                 restaurant.getAddress(),
-                restaurant.getPhoneNumber(),
                 restaurant.getImageUrl(),
                 restaurant.getOpeningTime(),
                 restaurant.getClosingTime());
 
         return ResponseEntity.status(HttpStatus.CREATED).body(response);
+    }
+
+    // Vendor closes their own restaurant
+    @PutMapping("/restaurant/close")
+    public ResponseEntity<String> closeRestaurant(@RequestHeader("X-Work-Email") String workEmail) {
+        restaurantService.closeRestaurant(workEmail);
+        return ResponseEntity.ok("Restaurant closed.");
+    }
+
+    // Vendor reopens their own restaurant
+    @PutMapping("/restaurant/reopen")
+    public ResponseEntity<String> reopenRestaurant(@RequestHeader("X-Work-Email") String workEmail) {
+        restaurantService.reopenRestaurant(workEmail);
+        return ResponseEntity.ok("Restaurant reopened.");
     }
 }
